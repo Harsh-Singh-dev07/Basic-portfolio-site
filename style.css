@@ -1,0 +1,162 @@
+/* ---------- General styles ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+  border-bottom: 3px solid #3498db;
+  display: inline-block;
+}
+
+/* ---------- Header ---------- */
+header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+nav a:hover {
+  color: #3498db;
+}
+
+/* ---------- Cards (education and projects) ---------- */
+.card {
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+  color: #3498db;
+  margin-bottom: 5px;
+}
+
+/* ---------- Skills ---------- */
+.skills-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills-list li {
+  background-color: #3498db;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+/* ---------- Projects ---------- */
+.project-container {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.project-container .card {
+  flex: 1;
+  min-width: 220px;
+}
+
+/* ---------- Buttons ---------- */
+button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #2176ad;
+}
+
+/* ---------- Hidden text for Read More ---------- */
+.hidden {
+  display: none;
+}
+
+/* ---------- Contact form ---------- */
+form {
+  background-color: white;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+#success-msg {
+  color: green;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* ---------- Responsive design (for mobile screens) ---------- */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 8px;
+  }
+}
